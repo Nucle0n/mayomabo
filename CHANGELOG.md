@@ -20,3 +20,4 @@ and this project intends to adhere to
 - Contribution and development guidelines (`CONTRIBUTING.md`).
 - Project changelog (`CHANGELOG.md`).
 - Initial documentation structure and navigation.
+- Automated GitHub-to-GitLab repository synchronization workflow.
