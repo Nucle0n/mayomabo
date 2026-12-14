@@ -24,3 +24,8 @@ and this project intends to adhere to
 - GitHub main branch protection using repository rulesets.
 - GitLab main branch protection with dedicated mirror deploy key permissions.
 - GitLab CI/CD configuration with Pipeline Secret Detection.
+- GitHub dependency graph and Dependabot security configuration.
+- GitHub private vulnerability reporting.
+- GitHub secret scanning and push protection.
+- GitLab CI/CD variable restrictions and protected resource access restrictions.
+- Initial full Git history secret detection scan.

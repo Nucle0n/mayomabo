@@ -1,4 +1,3 @@
-
 # Security and Privacy
 
 This directory contains the security, privacy and
@@ -33,6 +32,12 @@ data protection documentation of MAYOMABO.
 - Defense in depth.
 - Data minimization.
 - Traceability and accountability.
+
+## Documentation
+
+| Document | Description |
+|---|---|
+| [Repository Security](repository-security.md) | Repository protection, GitHub and GitLab security configuration, automated synchronization, SSH authentication, CI/CD security and secret detection. |
 
 ## Purpose
 
