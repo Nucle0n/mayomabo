@@ -21,3 +21,5 @@ and this project intends to adhere to
 - Project changelog (`CHANGELOG.md`).
 - Initial documentation structure and navigation.
 - Automated GitHub-to-GitLab repository synchronization workflow.
+- GitHub main branch protection using repository rulesets.
+- GitLab main branch protection with dedicated mirror deploy key permissions.
