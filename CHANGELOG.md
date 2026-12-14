@@ -23,3 +23,4 @@ and this project intends to adhere to
 - Automated GitHub-to-GitLab repository synchronization workflow.
 - GitHub main branch protection using repository rulesets.
 - GitLab main branch protection with dedicated mirror deploy key permissions.
+- GitLab CI/CD configuration with Pipeline Secret Detection.

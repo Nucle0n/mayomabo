@@ -1,0 +1,10 @@
+# ============================================================
+# MAYOMABO - GitLab CI/CD configuration
+# Nucleon System Software Labs
+# ============================================================
+
+stages:
+  - test
+
+include:
+  - template: Jobs/Secret-Detection.gitlab-ci.yml
