@@ -1,0 +1,37 @@
+
+# ==================================================
+# MAYOMABO - Git attributes configuration
+# Nucleon System Software Labs
+# ==================================================
+
+# Automatically detect text files and normalize line endings
+* text=auto eol=lf
+
+# Windows scripts
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary images
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+
+# Binary documents
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.pptx binary
+
+# Compressed files
+*.zip binary
+*.7z binary
+*.gz binary
+
+# Fonts
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary

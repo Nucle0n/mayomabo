@@ -1,0 +1,74 @@
+
+# ==================================================
+# MAYOMABO - Git ignore configuration
+# Nucleon System Software Labs
+# ==================================================
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+/secrets/
+credentials*.json
+client_secret*.json
+token.json
+token.pickle
+tokens/
+*.pem
+*.key
+
+# Private email data and backups
+/data/
+/exports/
+/backups/
+/private/
+*.mbox
+*.eml
+*.pst
+*.ost
+
+# Local databases
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Node.js
+node_modules/
+dist/
+coverage/
+.vite/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+/logs/
+/tmp/
+
+# IDE and editors
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Operating systems
+.DS_Store
+Thumbs.db
+Desktop.ini
