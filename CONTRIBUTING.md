@@ -187,8 +187,15 @@ testing, documentation and demonstrations.
 Suspected security vulnerabilities should not be disclosed
 through public issues.
 
-A dedicated security reporting procedure will be established
+Security vulnerabilities should be reported privately using
+the GitHub Private Vulnerability Reporting feature available
+in the primary repository.
+
+Additional security reporting procedures may be established
 as the project evolves.
+
+For more information about repository security, refer to
+the [repository security documentation](./docs/security/repository-security.md).
 
 ## 10. Artificial intelligence
 

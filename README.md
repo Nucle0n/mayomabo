@@ -86,7 +86,7 @@ Technical decisions will be documented throughout the design phase.
 ## Roadmap
 
 - [x] Project naming.
-- [ ] Repository initialization.
+- [x] Repository initialization.
 - [ ] Functional requirements.
 - [ ] Functional specifications.
 - [ ] Technical specifications.
