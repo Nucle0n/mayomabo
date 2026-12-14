@@ -9,9 +9,9 @@ design documentation of MAYOMABO.
 - Data requirements.
 - Business entities and relationships.
 - Data dictionary.
-- Conceptual Data Model (CDM / MCD).
-- Logical Data Model (LDM / MLD).
-- Physical Data Model (PDM / MPD).
+- Conceptual Data Model (CDM).
+- Logical Data Model (LDM).
+- Physical Data Model (PDM).
 - Database schemas.
 - Data integrity constraints.
 - Indexing strategies.

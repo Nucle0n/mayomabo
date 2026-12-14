@@ -16,6 +16,12 @@ specifications of MAYOMABO.
 - Acceptance criteria.
 - Project scope and constraints.
 
+## Documentation structure
+
+| Directory | Description |
+| --- | --- |
+| [Functional documentation](./functional/) | Project vision, target users, business needs, functional scope, requirements, business rules, constraints, MVP and roadmap. |
+
 ## Purpose
 
 Define what MAYOMABO must accomplish, how its features

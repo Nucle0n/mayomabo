@@ -30,6 +30,46 @@ All contributions should follow these principles:
 - Preserve backward compatibility whenever possible.
 - Provide appropriate tests for new functionality.
 
+### 2.1. Project language
+
+English is the official language of the MAYOMABO project.
+
+All project-related content must be written in English, including:
+
+- File and directory names.
+- Project documentation and README files.
+- Functional and technical specifications.
+- Architecture Decision Records (ADRs).
+- Source code identifiers.
+- Code comments and docstrings.
+- Configuration file comments and project-defined identifiers.
+- Test names and descriptions.
+- Branch names.
+- Commit messages.
+- Issues and pull requests.
+- Release notes and changelog entries.
+
+Use clear, consistent and technically accurate English.
+
+American English is the preferred spelling convention.
+
+Project-specific terminology must remain consistent across
+the source code, documentation and development resources.
+
+Existing identifiers and references must be preserved when
+translating or updating documentation.
+
+Exceptions to the English language convention include:
+
+- User interface translations and localization resources.
+- Language-specific test fixtures and synthetic datasets.
+- User-generated content.
+- External quotations and references.
+- Identifiers required by external standards, libraries or APIs.
+
+These exceptions must not compromise the consistency of
+the project's internal documentation and technical conventions.
+
 ## 3. Development workflow
 
 Before starting significant changes:
