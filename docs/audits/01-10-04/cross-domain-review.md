@@ -76,3 +76,22 @@ All 2,264 feature rows were screened by case-insensitive exact title and descrip
 ## Remaining work
 
 Exact matching does not detect paraphrases. The targeted semantic review is not exhaustive; no confirmed duplicate removal or contradiction-free certification is proposed. Review additional cross-domain semantics and feature-to-rule applicability before final consolidation. Shared responsibility proposals do not prescribe implementation architecture.
+
+## Documentary closure and residual reservations
+
+Closure review baseline: `3771013`. The project owner accepted continuation despite unavailable historical sources. This is not acceptance of reconstructed historical facts or unconditional semantic validation.
+
+Targeted review of the business-rule register confirms the separation of provider and internal permissions (RMB-034), authorization reassessment on import or restoration (RMB-063), architecture validation and deployment (RMB-108), logical and remote restoration (RMB-131), classification validation and application (RMB-175), simulation and remote changes (RMB-216, RMB-286), prior simulation for automatic rules (RMB-217), rule restoration and undoing effects (RMB-227), AI recommendations and authorization (RMB-251), and mandatory restrictions and configuration (RMB-552). These obligations are compatible within this limited review. FCT-012 and FCT-845 distinguish provider and internal authorization scopes; FCT-208 concerns logical architecture restoration; FCT-564 explicitly prohibits remote modification on simulation cancellation; FCT-2176 requires authorization reassessment in the target installation. These are targeted observations, not exhaustive applicability mappings.
+
+| Reservation | Disposition |
+| --- | --- |
+| Ten current strategic objectives versus eleven reported historically | Retain unresolved; revisit when original evidence becomes available. |
+| Conceptual coverage split of 48/7 versus 47/8 | Retain both reported distributions; do not select either without individual evidence. |
+| Historical equivalence of both feature populations and translated business rules | Retain unresolved; compare against original sources if recovered. |
+| Semantic overlap and contradiction screening | Partial; carry residual review into detailed functional design. |
+| Individual feature-to-rule and secondary need applicability | Refine during detailed design; mandatory protections remain binding. |
+| Individual functional requirements, prioritization and test traceability | Establish at the appropriate requirements/design milestone; confirm placement during 01.11. |
+| Provisional quantitative thresholds | Refine during design without weakening mandatory protections. |
+| Regulatory and provider constraints | Reassess before public distribution. |
+
+Step 01.10.04 documentary consolidation is complete within this qualified scope, pending integration of this closure record. Phase 01 final validation remains the responsibility of step 01.11. No feature identifiers or normative obligations are changed by this closure.

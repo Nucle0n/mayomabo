@@ -8,18 +8,19 @@ Last updated: 2026-12-15
 - Branch: `main`.
 - GitHub: https://github.com/Nucle0n/mayomabo
 - GitLab: https://gitlab.com/nss-labs/mayomabo
-- Last confirmed baseline commit: `604cfa2` (`docs: consolidate functional traceability across all 16 domains`).
-- GitHub and GitLab main references confirmed at `604cfa2`; GitLab pipelines not verified.
-- Reference archive: `mayomabo-604cfa2.zip`; ZIP integrity checked.
+- Last confirmed baseline commit: `3771013` (`docs: consolidate cross-domain consistency and streamline traceability audits`).
+- GitHub confirmed at `3771013`; last observed GitLab main reference was `604cfa2`. Mirror synchronization and pipelines remain unverified.
+- Reference archive: `mayomabo-3771013.zip`; ZIP integrity checked.
 
 ## Progress and resumption point
 
 - Phase 00: completed and validated.
 - Phase 01: in progress; steps 01.01–01.09 validated; 01.10.01–01.10.03 completed.
-- Step 01.10.04: documentary verification and consolidation in progress.
+- Step 01.10.04: documentary consolidation completed with explicit reservations; closure delivery pending integration.
 - Initial structural audit and domain catalog split completed and pushed to GitHub (`8456d9d`). Project state tracking established and all 16 domain file endings normalized (`82b9aff`); staged whitespace check passed.
-- Identifier and cross-reference consolidation was integrated in `5ad8e3a`. All 16 domains have been traversed. DOM-01 through DOM-04 positive qualifications have been projected into feature-centered matrices. Final structural checks completed on the reconstructed A–G snapshot. Next action: integrate G, rerun audits locally, inspect staged changes and commit the consolidation; then obtain historical sources or explicitly agree on deferred semantic reservations before closing 01.10.04. Secondary-link review, functional requirement formalization and individual prioritization remain pending.
-- Update README and CHANGELOG at the appropriate milestone; close 01.10, then perform 01.11 final audit and validation.
+- Identifier and cross-reference consolidation integrated in `5ad8e3a`; all-domain traceability integrated in `604cfa2`; transversal A–G consolidation integrated in `3771013`.
+- Next action: integrate the closure delivery, rerun audits, inspect staged changes, commit and confirm remote synchronization. Then perform 01.11 final audit and validation of phase 01. Update README and CHANGELOG at the appropriate milestone.
+- Historical source unavailability is accepted as non-blocking by the project owner; unresolved equivalence and coverage discrepancies must remain visible. See [closure reservations](audits/01-10-04/cross-domain-review.md).
 
 ## Reference baseline
 
@@ -81,7 +82,7 @@ The repository is the authoritative source of project context. Conversation hist
 - DOM-07 through DOM-16: provisional collective mappings cover FCT-456 through FCT-2264. Group associations do not establish individual applicability. All 2,264 features have been traversed.
 - All review and consolidation files remain under `docs/audits/01-10-04/`. Preserve original evidence; secondary links, missing candidates and historical equivalence remain open.
 - Cross-domain review must distinguish audit from reporting (DOM-03/DOM-12), architecture design from deployment, architecture restoration from mailbox restoration, logical restoration from independent backup, search from execution, and configuration from authorization.
-- Earlier delivery: [cross-domain review](audits/01-10-04/cross-domain-review.md), included in the reconstructed snapshot. Exact-match screening completed; semantic review and contradiction checks remain partial. Next: extend targeted semantic review and feature-to-rule applicability, report rationalization, automated checks and final consolidation. Do not treat structural checks as semantic validation.
+- Earlier delivery: [cross-domain review](audits/01-10-04/cross-domain-review.md), included in the reconstructed snapshot. Exact-match screening completed; semantic review and contradiction checks remain partial. Targeted semantic review and report rationalization completed within the documented scope. Do not treat structural checks as semantic validation.
 
 ## Normative applicability checkpoint
 
@@ -100,4 +101,4 @@ The repository is the authoritative source of project context. Conversation hist
 - All 3,255 primary identifiers present; 509 recognized ranges checked; no nomenclature or broken-file-link candidates. REQ-F001 remains a known example.
 - All 16 primary consolidation matrices cover 2,264 features; the 38 focused review rows in DOM-05/06 are supplementary, not duplicate definitions. Need identifiers in matrix rows are in range.
 - Traceability extraction remains at 20,494 records with no reported issues.
-- Structural checks complete; C, D and E remain semantically partial. No unconditional closure of 01.10.04 or validation of historical equivalence is claimed. G delivery awaits local verification and commit.
+- Structural checks complete; C, D and E remain semantically partial. G integrated in `3771013`. Documentary closure is qualified by the reservations recorded in the cross-domain review; no validation of historical equivalence is claimed.
