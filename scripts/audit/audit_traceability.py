@@ -3,7 +3,8 @@ from pathlib import Path
 from collections import Counter
 
 def main():
- p=argparse.ArgumentParser(); p.add_argument('--root',type=Path,default=Path('.')); p.add_argument('--output',type=Path,default=Path('docs/audits/01-10-04/traceability-audit.json')); a=p.parse_args()
+ p=argparse.ArgumentParser(); p.add_argument('--root',type=Path,default=Path('.')); p.add_argument('--format',choices=('summary','full'),default='summary'); p.add_argument('--output',type=Path,help='Output path relative to root, or absolute'); a=p.parse_args()
+ if a.output is None: a.output=Path('docs/audits/01-10-04/traceability-audit.json' if a.format=='summary' else 'tmp/audits/traceability-audit-full.json')
  base=a.root/'docs/specifications/functional'; records={}; issues=[]; groups=Counter(); definitions={}; needs=set(); problems=set()
  def rows(path):
   for n,line in enumerate(path.read_text().splitlines(),1):
@@ -51,5 +52,6 @@ def main():
   if t.startswith('BSN-') and t not in needs or s.startswith('PRB-') and s not in problems or re.fullmatch(r'(FCT|RMB)-\d+',s) and s not in definitions: issues.append({'type':'unknown_endpoint','source':s,'target':t})
  summary=Counter(f'{r["relationship"]}:{r["source"].split("-")[0]}' for r in records.values())
  report={'summary':dict(sorted(summary.items())), 'group_rows':dict(groups),'issues':issues,'records':list(records.values())}
- out=a.root/a.output; out.parent.mkdir(parents=True,exist_ok=True); out.write_text(json.dumps(report,indent=2)+'\n'); print(json.dumps({k:v for k,v in report.items() if k!='records'},indent=2))
+ compact={k:v for k,v in report.items() if k!='records'}
+ out=a.root/a.output; out.parent.mkdir(parents=True,exist_ok=True); out.write_text(json.dumps(report if a.format=='full' else compact,indent=2)+'\n'); print(json.dumps(compact,indent=2))
 if __name__=='__main__': main()

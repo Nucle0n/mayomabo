@@ -116,7 +116,7 @@ The `pending_group_expansion` status means that the source group association exi
 
 All 55 needs appear among feature candidates; 51 appear among individual rule candidates. Missing rule candidates do not establish missing normative coverage. Family-level coverage remains distinct. No individual feature-to-rule, requirement or test links are inferred by this extraction.
 
-Run `python3 scripts/audit/audit_traceability.py` from the repository root to regenerate the baseline. Review candidates against feature descriptions, need definitions, rule obligations and applicability conditions. Keep reviewed decisions separate from generated evidence so regeneration cannot erase them.
+Run `python3 scripts/audit/audit_traceability.py` from the repository root to regenerate the tracked summary. Use `python3 scripts/audit/audit_traceability.py --format full` to regenerate the complete evidence report under `tmp/audits/traceability-audit-full.json` (ignored by Git). Use `--output` to select another destination. The historical full report remains available in commit `604cfa2`; line references reflect the source snapshot used for each run. Review candidates against feature descriptions, need definitions, rule obligations and applicability conditions. Keep reviewed decisions separate from generated evidence so regeneration cannot erase them.
 
 ## 9. Feature-centered consolidation
 
@@ -125,3 +125,32 @@ Use the feature as the review unit. Record concise, meaningful primary contribut
 The first compact working matrices cover [DOM-05](../../audits/01-10-04/dom-05-traceability-consolidation.md) and [DOM-06](../../audits/01-10-04/dom-06-traceability-consolidation.md). These are provisional primary selections; review flags, secondary contributions, and historical equivalence remain open.
 
 Compact ranges may represent features sharing a justified contribution. Distinguish direct from enabling contributions; mixed ranges must disclose that distinction. Do not force a primary need when evidence is insufficient. See [DOM-07](../../audits/01-10-04/dom-07-traceability-consolidation.md).
+
+The DOM-01 through DOM-04 feature-centered projections preserve the supported and enabling qualifications of the earlier individual reviews without forcing primary needs or changing candidate status: [DOM-01](../../audits/01-10-04/dom-01-traceability-consolidation.md), [DOM-02](../../audits/01-10-04/dom-02-traceability-consolidation.md), [DOM-03](../../audits/01-10-04/dom-03-traceability-consolidation.md), [DOM-04](../../audits/01-10-04/dom-04-traceability-consolidation.md). These projections are not new semantic validations. Collective mappings in later domains remain distinct from individual proposals.
+
+## 10. Normative family applicability
+
+The business-rule register's primary-domain lists are family-level associations, not exhaustive individual applicability mappings or exclusive ownership assignments. Mandatory obligations apply whenever their conditions hold, irrespective of domain membership. Do not infer a feature-to-rule relationship solely from family membership or matching terminology.
+
+The family-level review identified an omitted DOM-14 association in RMB-F13. RMB-536 through RMB-585 cover configuration and customization; the correction retains DOM-01 and DOM-16. In particular, RMB-539, RMB-543, RMB-552, RMB-557 and RMB-582 distinguish configuration from authorization and mandatory protections. RMB-585 conditions configuration transfer on security and compatibility checks.
+
+The following reference domains are proposed review anchors, not exclusive owners. All other existing associations are retained pending individual applicability review.
+
+| Rule family | Family name | Reference domain |
+| --- | --- | --- |
+| RMB-F01 | Integrity and Preservation | DOM-15 |
+| RMB-F02 | Access and Authorization | DOM-10 |
+| RMB-F03 | Confidentiality | DOM-15 |
+| RMB-F04 | Organization | DOM-04 |
+| RMB-F05 | Classification | DOM-06 |
+| RMB-F06 | Rules and Automation | DOM-05 |
+| RMB-F07 | Artificial Intelligence | DOM-06 |
+| RMB-F08 | Simulation and Validation | DOM-07 |
+| RMB-F09 | Operation Execution | DOM-08 |
+| RMB-F10 | Autonomy and Maintenance | DOM-09 |
+| RMB-F11 | Traceability and Restoration | DOM-11 |
+| RMB-F12 | Quality and Transparency | DOM-12 |
+| RMB-F13 | Configuration and Customization | DOM-14 |
+| RMB-F14 | Portability and Interoperability | DOM-16 |
+
+This check establishes the presence of a proposed reference domain for every family. It does not establish completeness of secondary associations or individual feature-to-rule applicability. Historical equivalence remains open.

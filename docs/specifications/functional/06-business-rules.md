@@ -866,7 +866,7 @@ Primary need relationships (grouped, not individual mappings):
 | RMB-572 to RMB-578 | BSN-026, BSN-028, BSN-029, BSN-030, BSN-031, BSN-034, BSN-039 |
 | RMB-579 to RMB-585 | BSN-009, BSN-026, BSN-032, BSN-033, BSN-036, BSN-054, BSN-055 |
 
-Primary domains: DOM-01, DOM-16.
+Primary domains: DOM-01, DOM-14, DOM-16.
 
 ### 6.14. RMB-F14 - Portability and Interoperability
 

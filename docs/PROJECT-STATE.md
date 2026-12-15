@@ -8,9 +8,9 @@ Last updated: 2026-12-15
 - Branch: `main`.
 - GitHub: https://github.com/Nucle0n/mayomabo
 - GitLab: https://gitlab.com/nss-labs/mayomabo
-- Last confirmed GitHub commit: `5ad8e3a` (`docs: consolidate identifier nomenclatures and cross-reference audits`).
-- GitLab synchronization and pipelines for this commit have not been independently verified.
-- The original archive predates commit `4a0c58c`; its working documents are the audit baseline, supplemented by the catalog split.
+- Last confirmed baseline commit: `604cfa2` (`docs: consolidate functional traceability across all 16 domains`).
+- GitHub and GitLab main references confirmed at `604cfa2`; GitLab pipelines not verified.
+- Reference archive: `mayomabo-604cfa2.zip`; ZIP integrity checked.
 
 ## Progress and resumption point
 
@@ -18,7 +18,7 @@ Last updated: 2026-12-15
 - Phase 01: in progress; steps 01.01–01.09 validated; 01.10.01–01.10.03 completed.
 - Step 01.10.04: documentary verification and consolidation in progress.
 - Initial structural audit and domain catalog split completed and pushed to GitHub (`8456d9d`). Project state tracking established and all 16 domain file endings normalized (`82b9aff`); staged whitespace check passed.
-- Identifier and cross-reference consolidation was integrated in `5ad8e3a`. Resume at DOM-14 feature-centered traceability consolidation, followed by remaining domains, secondary-link review, functional requirement formalization and individual prioritization.
+- Identifier and cross-reference consolidation was integrated in `5ad8e3a`. All 16 domains have been traversed. DOM-01 through DOM-04 positive qualifications have been projected into feature-centered matrices. Final structural checks completed on the reconstructed A–G snapshot. Next action: integrate G, rerun audits locally, inspect staged changes and commit the consolidation; then obtain historical sources or explicitly agree on deferred semantic reservations before closing 01.10.04. Secondary-link review, functional requirement formalization and individual prioritization remain pending.
 - Update README and CHANGELOG at the appropriate milestone; close 01.10, then perform 01.11 final audit and validation.
 
 ## Reference baseline
@@ -75,33 +75,29 @@ The repository is the authoritative source of project context. Conversation hist
 
 ## Individual traceability checkpoint
 
-- Prepared reproducible extraction of documented relationships and grouped coverage candidates; local extraction confirmed (20,494 records; no extraction issues); commit pending. See [Traceability](specifications/functional/10-traceability.md).
-- Earlier action: apply feature-centered consolidation to DOM-08 onward; revisit provisional and secondary links before final validation. Secondary links and historical evidence remain open.
-- Deliver replacement files with their exact repository filenames. For multi-file updates, prefer ZIP archives preserving repository-relative paths.
-- DOM-01 review: 88 candidates, 10 supported contributions, 25 enabling contributions, 53 not established. See [review](audits/01-10-04/dom-01-traceability-review.md). No source associations changed.
+- Extraction integrated in `604cfa2`: 20,494 records, no extraction issues reported. See [Traceability](specifications/functional/10-traceability.md).
+- DOM-01 through DOM-04: 219 features, 1,408 reviewed candidates (115 supported, 481 enabling, 812 not established). Feature-centered projections preserve positive qualifications and link to original rationales; no new semantic validation.
+- DOM-05 and DOM-06: preliminary screening retained (195 supported, 212 enabling, 1,242 deferred); 236 provisional primary selections in compact matrices. Focused review of 38 flagged proposals and new rule-definition candidates recorded in those matrices.
+- DOM-07 through DOM-16: provisional collective mappings cover FCT-456 through FCT-2264. Group associations do not establish individual applicability. All 2,264 features have been traversed.
+- All review and consolidation files remain under `docs/audits/01-10-04/`. Preserve original evidence; secondary links, missing candidates and historical equivalence remain open.
+- Cross-domain review must distinguish audit from reporting (DOM-03/DOM-12), architecture design from deployment, architecture restoration from mailbox restoration, logical restoration from independent backup, search from execution, and configuration from authorization.
+- Earlier delivery: [cross-domain review](audits/01-10-04/cross-domain-review.md), included in the reconstructed snapshot. Exact-match screening completed; semantic review and contradiction checks remain partial. Next: extend targeted semantic review and feature-to-rule applicability, report rationalization, automated checks and final consolidation. Do not treat structural checks as semantic validation.
 
-- DOM-02 review: 225 candidates; 104 not established, 104 enabling, 17 supported. See [review](audits/01-10-04/dom-02-traceability-review.md). Proposed qualifications only; no source associations changed.
+## Normative applicability checkpoint
 
-- DOM-03 review: 508 candidates; 125 enabling, 336 not established, 47 supported. See [review](audits/01-10-04/dom-03-traceability-review.md). Proposed qualifications only.
-- DOM-04 review: 587 candidates; 227 enabling, 319 not established, 41 supported. See [review](audits/01-10-04/dom-04-traceability-review.md). Proposed qualifications only.
-- Review limitations: rationales cite feature and need definitions with a standardized qualification explanation; ambiguous cases and missing candidate links require further examination. DOM-03/DOM-12 potential overlap remains open. Architecture design and restoration must not be conflated with remote deployment and mailbox restoration.
+- Corrected the missing DOM-14 association in RMB-F13; all 635 obligation rows preserved. See [Business Rules](specifications/functional/06-business-rules.md) and [Traceability](specifications/functional/10-traceability.md).
+- Checked proposed reference-domain presence for all 14 families. Secondary association completeness and individual applicability remain open. No exclusive ownership or new normative obligations established.
+- Included in the reconstructed snapshot. Targeted secondary and individual applicability review remains partial; carry unresolved findings into final consolidation.
 
-- DOM-05 and DOM-06 preliminary screening: 1242 deferred, 212 enabling, 195 supported. Deferred pairs remain unqualified. Positive mappings are proposals, not validated traceability. See [DOM-05](audits/01-10-04/dom-05-traceability-review.md) and [DOM-06](audits/01-10-04/dom-06-traceability-review.md).
+## Generated report rationalization
 
-- Feature-centered method adopted: see Traceability section 9. DOM-05/06 compact matrices contain 236 provisional primary selections; prior screening retained unchanged. Do not count these as validated coverage.
+- The traceability audit now defaults to a tracked summary; `--format full` generates complete evidence in the ignored `tmp/audits/` directory. The full historical report remains in commit `604cfa2`. Manual review files are unchanged.
+- Both formats were checked against the previous generator on the updated snapshot; extraction records and summary are unchanged. Included in the reconstructed snapshot; semantic completeness remains open.
 
-- Local working archive supplied on 2026-12-15 is the current documentary baseline, not a verified remote snapshot. Focused review of 38 flagged DOM-05/06 proposals and new rule-definition candidates recorded in existing matrices. DOM-07 compact mapping covers FCT-456 through FCT-577 in 30 groups. All mappings remain provisional; secondary links and historical equivalence remain open. Next domain: DOM-10.
+## Final structural checkpoint (G)
 
-- DOM-08 and DOM-09 provisional group-level consolidation covers FCT-578 through FCT-842 without gaps or duplicates. See [DOM-08](audits/01-10-04/dom-08-traceability-consolidation.md) and [DOM-09](audits/01-10-04/dom-09-traceability-consolidation.md). Multiple needs in a row apply collectively, not to every feature. Individual applicability, secondary links and historical equivalence remain open. Next action at that checkpoint: consolidate DOM-10.
-
-- DOM-10 provisional group-level consolidation covers FCT-843 through FCT-1003 in 36 rows, with exact identifier coverage checked. See [DOM-10](audits/01-10-04/dom-10-traceability-consolidation.md). Individual secondary links and historical equivalence remain open. Next action: consolidate DOM-11 — Traceability and Restoration.
-
-- DOM-11 provisional group-level consolidation covers FCT-1004 through FCT-1166 in 43 rows; exact feature coverage and need identifiers checked. See [DOM-11](audits/01-10-04/dom-11-traceability-consolidation.md). Logical restoration and independent backup remain distinct. Secondary links and historical equivalence remain open. Next action: consolidate DOM-12 — Statistics and Reporting.
-
-- DOM-12 provisional group-level consolidation covers FCT-1167 through FCT-1338 in 34 rows; exact feature coverage and need identifiers checked. See [DOM-12](audits/01-10-04/dom-12-traceability-consolidation.md). DOM-03/DOM-12 shared analysis responsibilities remain open for final catalog audit. Next action: consolidate DOM-13.
-
-- DOM-13 provisional group-level consolidation covers FCT-1339 through FCT-1539 in 40 rows; exact feature coverage and need identifiers checked. See [DOM-13](audits/01-10-04/dom-13-traceability-consolidation.md). Search and execution remain distinct; secondary links and historical equivalence remain open. Next action: consolidate DOM-14.
-
-- DOM-14 provisional group-level consolidation covers FCT-1540 through FCT-1755 in 38 rows; exact coverage and need identifiers checked. See [DOM-14](audits/01-10-04/dom-14-traceability-consolidation.md). Configuration preferences do not grant authorization; secondary links and historical equivalence remain open. Next action: consolidate DOM-15.
-
-- DOM-15 and DOM-16 family-level review covers FCT-1756 through FCT-2264 in 33 rows, retaining source candidate associations and qualifying collective contributions. Structural checks passed. All 16 domains have now been traversed; individual semantic validation and historical equivalence remain open. Next action: cross-domain consistency review and reconciliation of provisional traceability methods, before final audit.
+- Restored canonical family names as the second column of the normative reference table to eliminate 14 false nomenclature alerts without weakening the audit.
+- All 3,255 primary identifiers present; 509 recognized ranges checked; no nomenclature or broken-file-link candidates. REQ-F001 remains a known example.
+- All 16 primary consolidation matrices cover 2,264 features; the 38 focused review rows in DOM-05/06 are supplementary, not duplicate definitions. Need identifiers in matrix rows are in range.
+- Traceability extraction remains at 20,494 records with no reported issues.
+- Structural checks complete; C, D and E remain semantically partial. No unconditional closure of 01.10.04 or validation of historical equivalence is claimed. G delivery awaits local verification and commit.

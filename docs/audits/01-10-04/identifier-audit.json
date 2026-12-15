@@ -92,7 +92,7 @@
   "broken_file_links": [],
   "distinct_local_table_ids": 378,
   "extended": {
-    "ranges_checked": 507,
+    "ranges_checked": 509,
     "range_candidates": [],
     "inline_secondary_candidates": {
       "REQ-F001": [
