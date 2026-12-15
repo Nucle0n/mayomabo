@@ -107,3 +107,21 @@ MoSCoW priorities are relative to a release. Applicable protections must accompa
 | Individual release priorities | Pending |
 
 Audit orphan identifiers, missing or unsupported links, duplicates, applicability, scope and release consistency. Do not infer a relationship solely from matching terminology. No implementation or test completion is claimed.
+
+## 8. Individual extraction baseline
+
+The [traceability audit](../../audits/01-10-04/traceability-audit.json) records 94 documented problem-to-need relationships, 145 conceptual need-to-rule-family relationships, 2,264 feature-to-domain memberships and 635 rule-to-family memberships. It also expands 181 feature group rows into 13,140 candidate feature-to-need relationships and 78 rule group rows into 4,216 candidate rule-to-need relationships.
+
+The `pending_group_expansion` status means that the source group association exists but individual applicability is not established. The `documented` status identifies a relationship explicitly recorded or structurally established in the current documents, not historical semantic validation. Evidence paths and line numbers refer to the audited snapshot.
+
+All 55 needs appear among feature candidates; 51 appear among individual rule candidates. Missing rule candidates do not establish missing normative coverage. Family-level coverage remains distinct. No individual feature-to-rule, requirement or test links are inferred by this extraction.
+
+Run `python3 scripts/audit/audit_traceability.py` from the repository root to regenerate the baseline. Review candidates against feature descriptions, need definitions, rule obligations and applicability conditions. Keep reviewed decisions separate from generated evidence so regeneration cannot erase them.
+
+## 9. Feature-centered consolidation
+
+Use the feature as the review unit. Record concise, meaningful primary contributions and add secondary links only when independently justified. A primary need proposal is not an exclusive mapping or a coverage confirmation. Preserve the extraction baseline and previous screening as audit evidence; unselected candidates remain open, not rejected. Flag ambiguous contributions and candidates outside the group baseline. Automated checks verify identifiers, uniqueness and feature completeness, not semantic validity.
+
+The first compact working matrices cover [DOM-05](../../audits/01-10-04/dom-05-traceability-consolidation.md) and [DOM-06](../../audits/01-10-04/dom-06-traceability-consolidation.md). These are provisional primary selections; review flags, secondary contributions, and historical equivalence remain open.
+
+Compact ranges may represent features sharing a justified contribution. Distinguish direct from enabling contributions; mixed ranges must disclose that distinction. Do not force a primary need when evidence is insufficient. See [DOM-07](../../audits/01-10-04/dom-07-traceability-consolidation.md).
