@@ -1099,4 +1099,3 @@ technology or execution architecture.
 | Authorization and Decision History | FCT-979 to FCT-989 | 11 |
 | Profiles and Configuration Assistance | FCT-990 to FCT-1003 | 14 |
 | **Total** | **FCT-843 to FCT-1003** | **161** |
-

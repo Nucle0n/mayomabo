@@ -930,4 +930,3 @@ or database representation.
 | Rule Monitoring and Improvement | FCT-317 to FCT-328 | 12 |
 | Versioning and Reuse | FCT-329 to FCT-341 | 13 |
 | **Total** | **FCT-220 to FCT-341** | **122** |
-

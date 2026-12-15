@@ -802,4 +802,3 @@ classification algorithm.
 | Processing Execution and Monitoring | FCT-436 to FCT-445 | 10 |
 | Quality Evaluation | FCT-446 to FCT-455 | 10 |
 | **Total** | **FCT-342 to FCT-455** | **114** |
-

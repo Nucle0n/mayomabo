@@ -1190,4 +1190,3 @@ technical data representation.
 | Statistical Data Exploration | FCT-1313 to FCT-1323 | 11 |
 | Indicator Qualification and Reliability | FCT-1324 to FCT-1338 | 15 |
 | **Total** | **FCT-1167 to FCT-1338** | **172** |
-

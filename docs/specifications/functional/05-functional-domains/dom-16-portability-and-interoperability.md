@@ -1564,4 +1564,3 @@ plugin system.
 | Exchange Integrity Verification | FCT-2235 to FCT-2249 | 15 |
 | Usage Reversibility and User Independence | FCT-2250 to FCT-2264 | 15 |
 | **Total** | **FCT-2019 to FCT-2264** | **246** |
-

@@ -669,4 +669,3 @@ engine or constraint evaluation algorithm.
 | Version and Evolution Management | FCT-204 to FCT-212 | 9 |
 | Templates and Reuse | FCT-213 to FCT-219 | 7 |
 | **Total** | **FCT-136 to FCT-219** | **84** |
-

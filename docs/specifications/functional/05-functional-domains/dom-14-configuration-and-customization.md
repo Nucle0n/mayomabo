@@ -1396,4 +1396,3 @@ configuration management architecture.
 | Configuration Import and Export | FCT-1728 to FCT-1741 | 14 |
 | Configuration Assistance and Recommendations | FCT-1742 to FCT-1755 | 14 |
 | **Total** | **FCT-1540 to FCT-1755** | **216** |
-

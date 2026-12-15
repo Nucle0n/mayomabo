@@ -339,4 +339,3 @@ provider integration library or synchronization mechanism.
 | Inventory Updates | FCT-055 to FCT-061 | 7 |
 | Inventory Integrity and Quality | FCT-062 to FCT-068 | 7 |
 | **Total** | **FCT-024 to FCT-068** | **45** |
-

@@ -165,4 +165,3 @@ provider integration library or implementation technology.
 | Connection Status and Monitoring | FCT-015 to FCT-019 | 5 |
 | Email Service Provider Management | FCT-020 to FCT-023 | 4 |
 | **Total** | **FCT-001 to FCT-023** | **23** |
-

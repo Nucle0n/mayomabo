@@ -1310,4 +1310,3 @@ search architecture.
 | Search Result Reuse | FCT-1513 to FCT-1524 | 12 |
 | Result Qualification and Coverage | FCT-1525 to FCT-1539 | 15 |
 | **Total** | **FCT-1339 to FCT-1539** | **201** |
-

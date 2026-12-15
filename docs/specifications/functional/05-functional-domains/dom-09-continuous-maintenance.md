@@ -994,4 +994,3 @@ deployment architecture.
 | Autonomous Behavior Control | FCT-817 to FCT-830 | 14 |
 | Periodic Maintenance Reporting | FCT-831 to FCT-842 | 12 |
 | **Total** | **FCT-701 to FCT-842** | **142** |
-

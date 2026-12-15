@@ -1650,4 +1650,3 @@ mechanism or software security architecture.
 | Secure Failure Handling | FCT-1988 to FCT-2000 | 13 |
 | Security and Confidentiality Center | FCT-2001 to FCT-2018 | 18 |
 | **Total** | **FCT-1756 to FCT-2018** | **263** |
-
