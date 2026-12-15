@@ -131,7 +131,7 @@ Optional dependencies must not compromise independent fundamental capabilities.
 | RSK-017 | Rising external service costs | Moderate | Local alternatives and budgets |
 | RSK-018 | Excessively complex interface | Moderate | Progressive feature presentation |
 
-Severity represents potential consequences, not likelihood. Likelihood and residual severity remain unevaluated. Distinguish project risk IDs RSK-001–018 from operational risk qualifications RSK01 etc.; preserve existing identifiers.
+Severity represents potential consequences, not likelihood. Likelihood and residual severity remain unevaluated. Distinguish project risk IDs RSK-001–018 from operational risk levels RSK-01 through RSK-04, defined in DOM-06; preserve existing identifiers.
 
 ## 5. Validated orientations
 

@@ -1,0 +1,112 @@
+{
+  "registers": {
+    "USR": {
+      "expected": 6,
+      "distinct_rows": 6,
+      "missing_rows": [],
+      "unexpected_mentions": [],
+      "repeated_rows": {}
+    },
+    "PRB": {
+      "expected": 43,
+      "distinct_rows": 43,
+      "missing_rows": [],
+      "unexpected_mentions": [],
+      "repeated_rows": {}
+    },
+    "BSN": {
+      "expected": 55,
+      "distinct_rows": 55,
+      "missing_rows": [],
+      "unexpected_mentions": [],
+      "repeated_rows": {}
+    },
+    "DOM": {
+      "expected": 16,
+      "distinct_rows": 16,
+      "missing_rows": [],
+      "unexpected_mentions": [],
+      "repeated_rows": {
+        "DOM-01": 3,
+        "DOM-02": 3,
+        "DOM-03": 3,
+        "DOM-04": 3,
+        "DOM-05": 3,
+        "DOM-06": 3,
+        "DOM-07": 3,
+        "DOM-08": 3,
+        "DOM-09": 3,
+        "DOM-10": 4,
+        "DOM-11": 4,
+        "DOM-12": 4,
+        "DOM-13": 4,
+        "DOM-14": 4,
+        "DOM-15": 4,
+        "DOM-16": 4
+      }
+    },
+    "FCT": {
+      "expected": 2264,
+      "distinct_rows": 2264,
+      "missing_rows": [],
+      "unexpected_mentions": [],
+      "repeated_rows": {}
+    },
+    "RMB": {
+      "expected": 635,
+      "distinct_rows": 635,
+      "missing_rows": [],
+      "unexpected_mentions": [],
+      "repeated_rows": {}
+    },
+    "REQ-NF": {
+      "expected": 165,
+      "distinct_rows": 165,
+      "missing_rows": [],
+      "unexpected_mentions": [],
+      "repeated_rows": {}
+    },
+    "CTR": {
+      "expected": 51,
+      "distinct_rows": 51,
+      "missing_rows": [],
+      "unexpected_mentions": [],
+      "repeated_rows": {}
+    },
+    "DEP": {
+      "expected": 12,
+      "distinct_rows": 12,
+      "missing_rows": [],
+      "unexpected_mentions": [],
+      "repeated_rows": {}
+    },
+    "RSK": {
+      "expected": 18,
+      "distinct_rows": 18,
+      "missing_rows": [],
+      "unexpected_mentions": [],
+      "repeated_rows": {}
+    }
+  },
+  "nomenclature_candidates": {},
+  "broken_file_links": [],
+  "distinct_local_table_ids": 378,
+  "extended": {
+    "ranges_checked": 507,
+    "range_candidates": [],
+    "inline_secondary_candidates": {
+      "REQ-F001": [
+        [
+          "07-non-functional-requirements.md",
+          5
+        ],
+        [
+          "11-reference-register.md",
+          5
+        ]
+      ]
+    },
+    "anchor_links_checked": 0,
+    "anchor_candidates": []
+  }
+}

@@ -21,7 +21,7 @@ Use uppercase documentary identifiers, hyphen separators and zero-padded numeric
 | RSK | RSK-001–018 | [Constraints and Dependencies](08-constraints-and-dependencies.md) |
 | TST | Pending | [Traceability](10-traceability.md) |
 
-RSK-001–018 denotes project risks; operational risk levels use their existing separate identifiers (e.g. RSK01 or RSK-01 as documented). Audit spelling variants before any normalization.
+RSK-001–018 denotes project risks; operational risk levels use RSK-01 through RSK-04, as defined in DOM-06. These are separate namespaces distinguished by numeric width.
 
 ## 3. Qualification letters
 
